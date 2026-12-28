@@ -10,7 +10,7 @@
     'art pop she was.mp4', 'deep modernity terminal.mp4', 
     'jerry b - local housing authority adventures.mp4',
     'round the clock business chat.mp4', 'smoothworld-takeover.mp4', 'smoothworld.mp4', 'standing outside the offie.mp4', 'tech lad.mp4',
-    'the metropole.mp4', 'the rat.mp4', 'the shunning.mp4', 'theeggman.mp4', 'sam smith dub.mp4', 'Kens abandoned animatic.mp4', 'City boy.mp4', 
+    'the metropole.mp4', 'the rat.mp4', 'the shunning.mp4', 'theeggman.mp4', 'sam smith dub.mp4', 'Kens abandoned animatic.mp4', 'City boy.mp4', 'ken frostapple.mp4', 'The burbs.mp4', 'RTCBC.mp4',  
   ];
     let videoAudioEnabled = false;
     let activeThumbnail = null;
